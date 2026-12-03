@@ -1,0 +1,21 @@
+# Java / Maven
+backend/target/
+backend/data/*.mv.db
+backend/data/*.trace.db
+backend/data/*.lock.db
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Local configuration and logs
+.env
+.env.*
+!.env.example
+*.log
+
+# IDE and generated modernization workspace metadata
+.idea/
+.vscode/
+.github/modernize/
